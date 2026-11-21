@@ -79,7 +79,7 @@ The extension prompts for `APIFY_TOKEN` on install and launches the server with 
 
 ## Tools (10)
 
-- `grants_finder`
+- `grants_finder`: Grants.gov by applicant type (nonprofits, small business, tribes, governments) plus NIH and NSF awards
 - `federal_contract_finder`
 - `sam_gov_opportunities`
 - `sbir_sttr_topic_radar`
