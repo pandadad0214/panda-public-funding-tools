@@ -4,6 +4,8 @@
 
 Give Claude, Cursor or any MCP client 10 public-money and filings tools: grants, contract awards and recompetes, SAM.gov opportunities, SBIR/STTR topics, SEC financials, clinical trials, Federal Register, recalls, VIN decode and EU tenders. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (40 tools in four focused servers).
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pandadad0214-panda-public-funding-tools-af2baa9b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pandadad0214-panda-public-funding-tools-af2baa9b)
+
 [![PyPI](https://img.shields.io/pypi/v/panda-public-funding-tools)](https://pypi.org/project/panda-public-funding-tools/)
 [![Latest Release](https://img.shields.io/github/v/release/pandadad0214/panda-public-funding-tools?label=latest%20release)](https://github.com/pandadad0214/panda-public-funding-tools/releases/latest)
 [![Umbrella](https://img.shields.io/badge/index-panda--federation--tools-blue)](https://github.com/pandadad0214/panda-federation-tools)
