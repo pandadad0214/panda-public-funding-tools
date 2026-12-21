@@ -34,6 +34,8 @@ uvx panda-public-funding-tools
 2. **Add the server to your MCP client:** command `uvx`, args `["panda-public-funding-tools"]`, env `APIFY_TOKEN` (Cursor JSON below).
 3. **Ask in plain words**, e.g. "Find open federal grants on wildfire sensors and the contracts in that NAICS ending in the next six months." Start with one or two inputs and read the `summary` / `agentSummary` line before widening.
 
+**Try it free in your browser (no signup):** [US Product Recalls Lookup (FDA + CPSC)](https://pandafederation.com/tools/us-product-recalls/) and the [International Public Tenders Explorer](https://pandafederation.com/tools/intl-public-tenders/).
+
 ```json
 {"mcpServers": {"panda-public-funding-tools": {"command": "uvx", "args": ["panda-public-funding-tools"], "env": {"APIFY_TOKEN": "apify_api_YOUR_TOKEN"}}}}
 ```
