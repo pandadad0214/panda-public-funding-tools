@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.pandadad0214/panda-public-funding-tools -->
 
-Give Claude, Cursor or any MCP client 10 public-money and filings tools: grants, contract awards and recompetes, SAM.gov opportunities, SBIR/STTR topics, SEC financials, clinical trials, Federal Register, recalls, VIN decode and EU tenders. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (42 tools in four focused servers).
+Give Claude, Cursor or any MCP client 12 public-money, trade and filings tools: grants, contract awards and recompetes, SAM.gov opportunities, SBIR/STTR topics, SEC financials, clinical trials, Federal Register, recalls, VIN decode and EU tenders. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (48 tools in four focused servers).
 
 > **What it is not:** not a grant-writing agency or hosted SaaS — this is a free, MIT-licensed local Python MCP server (`uvx panda-public-funding-tools`) that queries official public-funding APIs via Apify. **Pricing:** free to install; Apify Actor runs bill per event to your own Apify account ([live list rates](https://pandafederation.com/pricing.html)). **Product page:** [pandafederation.com/mcp.html](https://pandafederation.com/mcp.html).
 
@@ -51,7 +51,7 @@ uvx panda-public-funding-tools
 | Do not use when | The task is about papers and citations (use `panda-research-tools`), private-sector leads (`panda-leads-tools`) or site/email safety (`panda-web-security-tools`). |
 | Install | `uvx panda-public-funding-tools` (stdio, Python 3.11+) |
 | Auth | `APIFY_TOKEN` env var; runs bill to that Apify account. |
-| Tools | 10, listed under [Tools](#tools-10) |
+| Tools | 12, listed under [Tools](#tools-12) |
 | Outputs | JSON rows plus a one-line `summary` / `agentSummary`; Excel/CSV files on the Apify run. |
 | Side effects and cost | Starts Apify runs; pay per result; empty runs are not charged per result; `run_max_charge_usd` caps each call. Read-only toward third-party sites. |
 
@@ -83,7 +83,7 @@ gemini extensions install https://github.com/pandadad0214/panda-public-funding-t
 
 The extension prompts for `APIFY_TOKEN` on install and launches the server with `uvx panda-public-funding-tools`. Gallery listing is automatic once this public repo carries the `gemini-cli-extension` topic and a root `gemini-extension.json` (crawled daily).
 
-## Tools (10)
+## Tools (12)
 
 - `grants_finder`: Grants.gov by applicant type (nonprofits, small business, tribes, governments) plus NIH and NSF awards
 - `federal_contract_finder`
@@ -95,6 +95,8 @@ The extension prompts for `APIFY_TOKEN` on install and launches the server with 
 - `product_recall_monitor`
 - `vin_decoder_recalls`
 - `eu_ted_tenders`
+- `international_public_tenders`: UK Find a Tender, UK Contracts Finder, Australia AusTender and Canada CanadaBuys tenders in unified OCDS records
+- `hts_tariff_lookup`: official USITC Harmonized Tariff Schedule codes and US import duty rates (General, Special FTA, Column 2)
 
 Each tool runs one Apify Actor on your account. Empty runs are not charged per result; every call is capped by `run_max_charge_usd`. Full schemas and prices: [umbrella README](https://github.com/pandadad0214/panda-federation-tools#domain-tool-lists).
 
