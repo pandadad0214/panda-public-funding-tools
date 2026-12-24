@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.pandadad0214/panda-public-funding-tools -->
 
-Give Claude, Cursor or any MCP client 10 public-money and filings tools: grants, contract awards and recompetes, SAM.gov opportunities, SBIR/STTR topics, SEC financials, clinical trials, Federal Register, recalls, VIN decode and EU tenders. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (40 tools in four focused servers).
+Give Claude, Cursor or any MCP client 10 public-money and filings tools: grants, contract awards and recompetes, SAM.gov opportunities, SBIR/STTR topics, SEC financials, clinical trials, Federal Register, recalls, VIN decode and EU tenders. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (42 tools in four focused servers).
 
 > **What it is not:** not a grant-writing agency or hosted SaaS — this is a free, MIT-licensed local Python MCP server (`uvx panda-public-funding-tools`) that queries official public-funding APIs via Apify. **Pricing:** free to install; Apify Actor runs bill per event to your own Apify account ([live list rates](https://pandafederation.com/pricing.html)). **Product page:** [pandafederation.com/mcp.html](https://pandafederation.com/mcp.html).
 
