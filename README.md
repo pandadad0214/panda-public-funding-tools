@@ -46,7 +46,7 @@ uvx panda-public-funding-tools
 
 | Field | Value |
 | --- | --- |
-| Purpose | Focused MCP server with 10 public-money and filings tools: grants, contract awards and recompetes, SAM.gov opportunities, SBIR/STTR topics, SEC financials, clinical trials, Federal Register, recalls, VIN decode and EU tenders. |
+| Purpose | Focused MCP server with 12 public-money and filings tools: grants, contract awards and recompetes, SAM.gov opportunities, SBIR/STTR topics, SEC financials, clinical trials, Federal Register, recalls, VIN decode and EU tenders. |
 | Use when | A task needs public funding, contract, filing, regulatory or safety-recall data from official government APIs (US federal sources plus EU TED tenders). |
 | Do not use when | The task is about papers and citations (use `panda-research-tools`), private-sector leads (`panda-leads-tools`) or site/email safety (`panda-web-security-tools`). |
 | Install | `uvx panda-public-funding-tools` (stdio, Python 3.11+) |
