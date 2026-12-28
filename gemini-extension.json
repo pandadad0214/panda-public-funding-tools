@@ -1,6 +1,6 @@
 {
   "name": "panda-public-funding-tools",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Public money & trade MCP tools: grants, contracts, SAM.gov/EU/UK/AU/CA tenders, SBIR, SEC, trials, FedReg, recalls, VIN, US HTS tariffs (12 tools).",
   "contextFileName": "GEMINI.md",
   "settings": [
