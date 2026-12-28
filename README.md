@@ -100,6 +100,41 @@ The extension prompts for `APIFY_TOKEN` on install and launches the server with 
 
 Each tool runs one Apify Actor on your account. Empty runs are not charged per result; every call is capped by `run_max_charge_usd`. Full schemas and prices: [umbrella README](https://github.com/pandadad0214/panda-federation-tools#domain-tool-lists).
 
+## Rate limits, errors, and output shape
+
+- **No double-charge retries:** Inherits `panda-federation-tools` retry behavior—only pre-run failures where no Actor run started (HTTP `429` rate limits and connection errors, up to 2 attempts) are retried, honoring `Retry-After` headers capped at 30s.
+- **Fresh runs & free keyless option:** Every tool runs fresh on your `APIFY_TOKEN` (empty runs are not charged per result). For free, keyless, edge-cached lookups (9 tools including USGS Earthquakes), use `https://mcp.pandafederation.com/mcp` (policy & worked examples at `https://mcp.pandafederation.com/metadata.json`).
+- **Worked JSON output shape (success):**
+
+```json
+{
+  "actor": "pandadad0214/us-federal-grants-finder",
+  "count": 1,
+  "agentSummary": "grants_finder: returned 1 item(s) from pandadad0214/us-federal-grants-finder.",
+  "items": [
+    {
+      "opportunityNumber": "USDA-RD-2026-001",
+      "title": "Rural Broadband Technical Assistance",
+      "agency": "Department of Agriculture",
+      "status": "posted"
+    }
+  ]
+}
+```
+
+- **Structured error payload (`isError: true`):**
+
+```json
+{
+  "error": "Apify rate limit reached. Retry after 12s.",
+  "code": "rate_limited",
+  "status": 429,
+  "retryable": true,
+  "retry_after_seconds": 12.0,
+  "actor": "pandadad0214/us-federal-grants-finder"
+}
+```
+
 ## Sibling domain servers
 
 - [`panda-research-tools`](https://github.com/pandadad0214/panda-research-tools) — Scholarly integrity and papers: citation checks, literature and PubMed search, academic experts, PDF tables, Wayback Machine snapshots, topic trends.
