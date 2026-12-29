@@ -1,5 +1,7 @@
 # Panda Public Funding Tools
 
+[![pandadad0214/panda-public-funding-tools MCP server](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools/badges/score.svg)](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools)
+
 <!-- mcp-name: io.github.pandadad0214/panda-public-funding-tools -->
 
 Give Claude, Cursor or any MCP client 12 public-money, trade and filings tools: grants, contract awards and recompetes, SAM.gov opportunities, SBIR/STTR topics, SEC financials, clinical trials, Federal Register, recalls, VIN decode and EU tenders. Each tool runs one public-data Apify Actor on your own Apify account and is priced per result. Part of the [Panda Federation](https://github.com/pandadad0214/panda-federation-tools) toolkit (48 tools in four focused servers).
