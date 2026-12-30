@@ -57,6 +57,12 @@ uvx panda-public-funding-tools
 | Outputs | JSON rows plus a one-line `summary` / `agentSummary`; Excel/CSV files on the Apify run. |
 | Side effects and cost | Starts Apify runs; pay per result; empty runs are not charged per result; `run_max_charge_usd` caps each call. Read-only toward third-party sites. |
 
+## Start-of-year checklist workflow
+
+To prepare a January planning brief, use `federal_register_monitor` for recent rules and upcoming comment deadlines, `eu_ted_tenders` or `sam_gov_opportunities` for open procurement, and `grants_finder` for funding deadlines. For an import review, pair `hts_tariff_lookup` with `product_recall_monitor`; tariff lookup is not legal or customs advice.
+
+Start with one to three items and set `run_max_charge_usd` on each call.
+
 ## Other ways to install
 
 From the umbrella package (same tools):
