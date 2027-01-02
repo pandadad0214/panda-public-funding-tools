@@ -63,6 +63,12 @@ To prepare a January planning brief, use `federal_register_monitor` for recent r
 
 Start with one to three items and set `run_max_charge_usd` on each call.
 
+## Recurring check workflow
+
+Before adding a supplier, review its SEC filings (`sec_financials_excel`) if it is a public company, search for product recalls involving the firm (`product_recall_monitor`), and check recent rules (`federal_register_monitor`). Record each source and date; no returned record does not prove that a supplier is risk-free.
+
+Start with one to three items and set `run_max_charge_usd` on each call.
+
 ## Other ways to install
 
 From the umbrella package (same tools):
